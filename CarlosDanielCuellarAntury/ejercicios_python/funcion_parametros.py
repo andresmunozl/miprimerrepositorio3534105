@@ -1,4 +1,4 @@
-def correr (nombre, marca_zapatos, tipo_hidratacion):
+def correr (nombre: str, marca_zapatos: str, tipo_hidratacion: str):
     print(f"el corredor de nombre {nombre} tiene zapatos {marca_zapatos} y su hidratacion es {tipo_hidratacion}")
 
 for i in range(2):    
